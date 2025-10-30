@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Task Orbit",
+    "slug": "task-orbit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "taskorbit",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "cover",
+      "backgroundColor": "#0f172a"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#0f172a",
+          "sounds": []
+        }
+      ]
+    ]
+  }
+}

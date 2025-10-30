@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+.expo/
+.expo-shared/
+server/dist/
+server/task_orbit.db
+*.db
+.env
+server/.env
+mobile/.env
