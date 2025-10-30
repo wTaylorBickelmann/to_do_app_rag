@@ -1,0 +1,23 @@
+{
+  "name": "task-orbit-server",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc -p ."
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "langchain": "^0.2.12",
+    "zod": "^3.23.8",
+    "dotenv": "^16.4.5",
+    "better-sqlite3": "^9.4.3",
+    "@langchain/google": "^0.0.9"
+  },
+  "devDependencies": {
+    "tsx": "^4.9.0",
+    "typescript": "^5.4.5"
+  }
+}
