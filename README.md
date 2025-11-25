@@ -7,6 +7,7 @@ Task Orbit is a Trello-inspired personal planning system that pairs a cross-plat
 ```
 .
 ├── mobile/     # Expo React Native app for Android and iOS
+├── swiftui/    # SwiftUI multi-platform app for iOS and macOS
 └── server/     # Express + LangChain API with SQLite persistence
 ```
 
@@ -49,6 +50,14 @@ npx expo start
 ```
 
 Use the Expo Go app or an emulator (Android Studio / Xcode) to open the project. The home screen renders the board, suggestions, and controls for managing tasks.
+
+### SwiftUI multi-platform app (`swiftui/`)
+
+The SwiftUI build targets iOS and macOS from a single codebase and mirrors the Trello-style board plus Gemini coaching.
+
+1. Open `swiftui/TaskOrbit` in Xcode 15+.
+2. Add an environment variable `GEMINI_API_KEY` to your scheme (or rely on the offline heuristics baked into the app).
+3. Run on iPhone, iPad, or macOS. Drag cards between columns, mark them done, and hit **Refresh** to fetch fresh Gemini tips informed by your recent tasks.
 
 ### Suggested workflow
 
